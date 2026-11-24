@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0a1220;
+  --color-accent: #6ea8ff;
+}
+body {
+  background-color: var(--color-bg);
+  color: #e6edf7;
+}
