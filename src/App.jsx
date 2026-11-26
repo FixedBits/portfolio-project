@@ -5,7 +5,7 @@ function App() {
     <>
       <nav className="flex items-center justify-between px-8 py-6">
         <a href="#">Victor Soto</a>
-        <ul className="flex gap-6 text-slate-400">
+        <ul className="flex gap-6 text-accent">
           <li>
             <a href="#projects">Projects</a>
           </li>
@@ -17,6 +17,7 @@ function App() {
           </li>
         </ul>
       </nav>
+      <p>Front-end web developer</p>
       <h1 className="sm:text-3xl md:text-4xl text-2xl">Portfolio Page</h1>
     </>
   );
