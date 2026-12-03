@@ -20,6 +20,15 @@ function App() {
       <section className="px-8 py-20">
         <p className="text-sm uppercase tracking-wide text-accent">Front-end web developer</p>
         <h1 className="text-3xl md:text-6xl font-bold">I build React interfaces that make sense to real people.</h1>
+        <p className="mt-4 text-slate-400 max-w-xl">A decade of helping customers through confusing software taught me what frustrates users. Now I build the interfaces that avoid it, with React, JavaScript, and a psychology background.</p>
+        <div className="mt-6 flex gap-4">
+          <a href="#projects" className="bg-accent text-bg font-semibold px-5 py-3 rounded-lg">
+            View projects
+          </a>
+          <a href="#" className="border border-accent text-accent font-semibold px-5 py-3 rounded-lg">
+            Resume
+          </a>
+        </div>
       </section>
     </>
   );
