@@ -4,6 +4,10 @@
   --color-bg: #0a1220;
   --color-accent: #6ea8ff;
 }
+
+html {
+  scroll-behavior: smooth;
+}
 body {
   background-color: var(--color-bg);
   color: #e6edf7;
