@@ -31,7 +31,7 @@ function ProjectCard({ project }) {
 function App() {
   return (
     <>
-      <div className="mx-auto max-w-4xl">
+      <div className="mx-auto max-w-4xl lg:max-w-6xl">
         <div className="pointer-events-none fixed top-40 left-1/2 -z-10 h-72 w-72 -translate-x-1/2 rounded-full bg-accent/20 blur-3xl"> </div>
         <nav className="flex items-center justify-between px-5 py-6 sticky top-0 z-50 bg-linear-to-b from-bg to-bg/0 backdrop-blur-sm">
           <a href="#" className="whitespace-nowrap">
@@ -62,20 +62,20 @@ function App() {
             </a>
           </div>
         </section>
-        <section id="projects" className="px-8 pt-10 pb-20">
+        <section id="projects" className="px-8 pt-10 pb-20 scroll-mt-10">
           <h2 className="text-2xl font-bold">Projects</h2>
-          <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
+          <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {projects.map((project) => (
               <ProjectCard key={project.id} project={project} />
             ))}
           </div>
         </section>
-        <section id="about" className="px-8 py-20">
+        <section id="about" className="px-8 py-20 scroll-mt-10">
           <h2 className=" mb-4 text-2xl font-bold">About</h2>
           <p className="text-slate-400">Psychology taught me that an idea only counts once someone else can test it and get the same result. I bring that mindset to code: I write things that are easy to review, question my own changes, and verify that they work instead of assuming.</p>
           <p className="mt-4 text-slate-400">A decade in client support showed me where interfaces fail people. The most important action looks like plain text, required steps are buried, and users can't tell what they've finished. I build with those lessons in mind.</p>
         </section>
-        <section id="contact" className=" px-8 py-10">
+        <section id="contact" className=" px-8 py-10 scroll-mt-10">
           <h2 className="mb-4 text-2xl font-bold">Contact</h2>
           <p className="text-slate-400">I'm looking for a front-end role where I can keep building and growing on a team. If you'd like to talk, email me or find me on LinkedIn and GitHub.</p>
 
