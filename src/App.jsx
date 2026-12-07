@@ -107,12 +107,25 @@ function App() {
           </div>
         </section>
         <section id="about" className="px-8 py-20">
-          <h2 className="text-2xl font-bold">About</h2>
-          <p>lorem ipsum Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod at vel doloribus quisquam nam quasi sit sunt eius nobis, illum quidem officia possimus, impedit delectus expedita tempora odio cumque sapiente?</p>
+          <h2 className=" mb-4 text-2xl font-bold">About</h2>
+          <p className="text-slate-400">Psychology taught me that an idea only counts once someone else can test it and get the same result. I bring that mindset to code: I write things that are easy to review, question my own changes, and verify that they work instead of assuming.</p>
+          <p className="mt-4 text-slate-400">A decade in client support showed me where interfaces fail people. The most important action looks like plain text, required steps are buried, and users can't tell what they've finished. I build with those lessons in mind.</p>
         </section>
-        <section id="contact" className="px-8 py-20">
-          <h2 className="text-2xl font-bold">Contact</h2>
-          <p>lorem ipsum Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod at vel doloribus quisquam nam quasi sit sunt eius nobis, illum quidem officia possimus, impedit delectus expedita tempora odio cumque sapiente?</p>
+        <section id="contact" className=" px-8 py-20">
+          <h2 className="mb-4 text-2xl font-bold">Contact</h2>
+          <p className="text-slate-400">I'm looking for a front-end role where I can keep building and growing on a team. If you'd like to talk, email me or find me on LinkedIn and GitHub.</p>
+
+          <div className="mt-6 flex gap-4">
+            <a href="mailto:living@gmail.com" className="text-accent underline">
+              Email me
+            </a>
+            <a href="https://www.linkedin.com/in/victor-soto/" target="_blank" rel="noopener noreferrer" className="text-accent underline">
+              LinkedIn
+            </a>
+            <a href="https://github.com/FixedBits" target="_blank" rel="noopener noreferrer" className="text-accent underline">
+              GitHub
+            </a>
+          </div>
         </section>
       </div>
     </>
