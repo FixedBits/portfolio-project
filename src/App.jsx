@@ -1,51 +1,12 @@
 import "./App.css";
-
-const projects = [
-  {
-    id: 1,
-    title: "CRM Client Dashboard",
-    description: "Multi-page client dashboard with charts, activity feed, client records, and reports, including add, edit, and delete.",
-    tags: ["React", "React Router", "Recharts"],
-    liveDemo: "https://fixedbits.github.io/client-dashboard/",
-    sourceCode: "https://github.com/FixedBits/client-dashboard",
-  },
-  {
-    id: 2,
-    title: "Financial Tracker",
-    description: "Track income and expenses with filters, editing, and saved data that stays after a refresh.",
-    tags: ["React", "localStorage"],
-    liveDemo: "https://fixedbits.github.io/financial-tracker/",
-    sourceCode: "https://github.com/FixedBits/financial-tracker",
-  },
-  {
-    id: 3,
-    title: "React Q&A Knowledge Base",
-    description: "Searchable question and answer cards covering React concepts, with live filtering.",
-    tags: ["React", "Vite"],
-    liveDemo: "https://fixedbits.github.io/react-qa-knowledge-base/",
-    sourceCode: "https://github.com/FixedBits/react-qa-knowledge-base",
-  },
-  {
-    id: 4,
-    title: "UI Showcase",
-    description: "Component showcase in plain HTML, CSS, and JavaScript, with an accessible modal and scroll-in animations.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    liveDemo: "https://fixedbits.github.io/ui-showcase/",
-    sourceCode: "https://github.com/FixedBits/ui-showcase",
-  },
-  {
-    id: 5,
-    title: "Todo App",
-    description: "A fundamentals project built with plain HTML, CSS, and JavaScript, saving tasks in local storage.",
-    tags: ["HTML", "CSS", "JavaScript", "localStorage"],
-    liveDemo: "https://fixedbits.github.io/local-to-do-list/",
-    sourceCode: "https://github.com/FixedBits/local-to-do-list",
-  },
-];
+import { FiMail } from "react-icons/fi";
+import { FaLinkedin, FaGithub } from "react-icons/fa";
+import projects from "./data/projects";
 
 function ProjectCard({ project }) {
   return (
     <div className="flex flex-col gap-6 rounded-lg border border-white/10 bg-white/5 p-6 shadow-lg backdrop-blur-md">
+      <img src={project.image} alt={project.title} className="rounded-lg w-full aspect-video object-cover object-top" />
       <h3 className="text-xl font-bold">{project.title}</h3>
       <p>{project.description}</p>
       <ul className="flex flex-wrap gap-2">
@@ -71,9 +32,12 @@ function App() {
   return (
     <>
       <div className="mx-auto max-w-4xl">
-        <nav className="flex items-center justify-between px-8 py-6 sticky top-0 z-50 bg-linear-to-b from-bg to-bg/0 backdrop-blur-sm">
-          <a href="#">Victor Soto</a>
-          <ul className="flex gap-6 text-accent">
+        <div className="pointer-events-none fixed top-40 left-1/2 -z-10 h-72 w-72 -translate-x-1/2 rounded-full bg-accent/20 blur-3xl"> </div>
+        <nav className="flex items-center justify-between px-5 py-6 sticky top-0 z-50 bg-linear-to-b from-bg to-bg/0 backdrop-blur-sm">
+          <a href="#" className="whitespace-nowrap">
+            Victor Soto
+          </a>
+          <ul className="flex gap-4 text-accent">
             <li>
               <a href="#projects">Projects</a>
             </li>
@@ -86,9 +50,9 @@ function App() {
           </ul>
         </nav>
         <section className="px-8 pt-20 pb-10">
-          <p className="mb-3 text-sm uppercase tracking-wide text-accent">Front-end web developer</p>
+          <p className="mb-4 text-sm uppercase tracking-wide text-accent">Front-end web developer</p>
           <h1 className="text-3xl md:text-6xl font-bold">I build React interfaces that make sense to real people.</h1>
-          <p className="mt-4 text-slate-400 max-w-xl">A decade of helping clients through the bugs and confusing screens of a web app taught me what frustrates users. Now I build interfaces that avoid those problems, with React, JavaScript, and a psychology background.</p>
+          <p className="mt-7 text-slate-400 max-w-xl">A decade of helping clients through the bugs and confusing screens of a web app taught me what frustrates users. I heard their feedback firsthand, so now I build interfaces that avoid those problems, with React, JavaScript, and a psychology background.</p>
           <div className="mt-6 flex gap-4">
             <a href="#projects" className="bg-accent text-bg font-semibold px-5 py-3 rounded-lg">
               View projects
@@ -111,22 +75,33 @@ function App() {
           <p className="text-slate-400">Psychology taught me that an idea only counts once someone else can test it and get the same result. I bring that mindset to code: I write things that are easy to review, question my own changes, and verify that they work instead of assuming.</p>
           <p className="mt-4 text-slate-400">A decade in client support showed me where interfaces fail people. The most important action looks like plain text, required steps are buried, and users can't tell what they've finished. I build with those lessons in mind.</p>
         </section>
-        <section id="contact" className=" px-8 py-20">
+        <section id="contact" className=" px-8 py-10">
           <h2 className="mb-4 text-2xl font-bold">Contact</h2>
           <p className="text-slate-400">I'm looking for a front-end role where I can keep building and growing on a team. If you'd like to talk, email me or find me on LinkedIn and GitHub.</p>
 
-          <div className="mt-6 flex gap-4">
-            <a href="mailto:living@gmail.com" className="text-accent underline">
-              Email me
-            </a>
-            <a href="https://www.linkedin.com/in/victor-soto/" target="_blank" rel="noopener noreferrer" className="text-accent underline">
-              LinkedIn
-            </a>
-            <a href="https://github.com/FixedBits" target="_blank" rel="noopener noreferrer" className="text-accent underline">
-              GitHub
-            </a>
+          <div className="flex justify-center mt-6 gap-8">
+            <div className="flex flex-col items-center gap-3">
+              <FiMail className="text-2xl text-accent" />
+              <a href="mailto:livetoengage@gmail.com" className="text-accent hover:underline">
+                Email me
+              </a>
+            </div>
+            <div className="flex flex-col items-center gap-3">
+              <FaLinkedin className="text-2xl text-accent" />
+
+              <a href="https://www.linkedin.com/in/victor-soto/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
+                LinkedIn
+              </a>
+            </div>
+            <div className="flex flex-col items-center gap-3">
+              <FaGithub className="text-2xl text-accent" />
+              <a href="https://github.com/FixedBits" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
+                GitHub
+              </a>
+            </div>
           </div>
         </section>
+        <footer className="text-sm px-4 py-6 text-center text-slate-400">&copy; {new Date().getFullYear()} Victor Soto. Built with React and Tailwind.</footer>
       </div>
     </>
   );

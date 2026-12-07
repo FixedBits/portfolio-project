@@ -1,0 +1,55 @@
+import crmDashboardPage from "../images/crm-dashboard-page.png";
+import financialTrackerPage from "../images/financial-tracker.png";
+import reactQaKnowledgeBasePage from "../images/react-qa-app.png";
+import uiShowcasePage from "../images/ui-showcase-content.png";
+import todoAppPage from "../images/todo-app.png";
+
+const projects = [
+  {
+    id: 1,
+    image: crmDashboardPage,
+    title: "CRM Client Dashboard",
+    description: "Multi-page client dashboard with charts, activity feed, client records, and reports, including add, edit, and delete.",
+    tags: ["React", "React Router", "Recharts"],
+    liveDemo: "https://fixedbits.github.io/client-dashboard/",
+    sourceCode: "https://github.com/FixedBits/client-dashboard",
+  },
+  {
+    id: 2,
+    image: financialTrackerPage,
+    title: "Financial Tracker",
+    description: "Track income and expenses with filters, editing, and saved data that stays after a refresh.",
+    tags: ["React", "localStorage"],
+    liveDemo: "https://fixedbits.github.io/financial-tracker/",
+    sourceCode: "https://github.com/FixedBits/financial-tracker",
+  },
+  {
+    id: 3,
+    image: reactQaKnowledgeBasePage,
+    title: "React Q&A Knowledge Base",
+    description: "Searchable question and answer cards covering React concepts, with live filtering.",
+    tags: ["React", "Vite"],
+    liveDemo: "https://fixedbits.github.io/react-qa-knowledge-base/",
+    sourceCode: "https://github.com/FixedBits/react-qa-knowledge-base",
+  },
+  {
+    id: 4,
+    image: uiShowcasePage,
+    title: "UI Showcase",
+    description: "Component showcase in plain HTML, CSS, and JavaScript, with an accessible modal and scroll-in animations.",
+    tags: ["HTML", "CSS", "JavaScript"],
+    liveDemo: "https://fixedbits.github.io/ui-showcase/",
+    sourceCode: "https://github.com/FixedBits/ui-showcase",
+  },
+  {
+    id: 5,
+    image: todoAppPage,
+    title: "Todo App",
+    description: "A fundamentals project built with plain HTML, CSS, and JavaScript, saving tasks in local storage.",
+    tags: ["HTML", "CSS", "JavaScript", "localStorage"],
+    liveDemo: "https://fixedbits.github.io/local-to-do-list/",
+    sourceCode: "https://github.com/FixedBits/local-to-do-list",
+  },
+];
+
+export default projects;
