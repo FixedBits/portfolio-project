@@ -1,16 +1,30 @@
-# React + Vite
+# Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio site, built to show my web projects in one place. Mobile-first, with a dark navy design, frosted project cards, and a layout that adapts from phone to desktop.
 
-Currently, two official plugins are available:
+**Live site:** https://fixedbits.github.io/portfolio-project/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Mobile-first responsive layout with phone, tablet, and desktop breakpoints
+- Sticky navigation with smooth scrolling and a fading, blurred background
+- Project cards built from a data file, split into featured projects and an Also built section
+- Soft background glow and frosted project cards
+- Clickable contact links with icons
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React with Vite
+- Tailwind CSS
+- react-icons
+- Deployed with GitHub Pages (gh-pages)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Notes
+
+- Project info is stored in `src/data/projects.js` and rendered with one reusable card component.
+- Theme colors are defined once in `src/index.css`.
+- Deployed with `npm run deploy`, which builds the site and publishes the `dist` folder to the `gh-pages` branch.
+
+## Author
+
+Built by [FixedBits](https://github.com/FixedBits).
