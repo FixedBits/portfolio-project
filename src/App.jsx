@@ -31,13 +31,13 @@ function ProjectCard({ project }) {
 function App() {
   return (
     <>
-      <div className="mx-auto max-w-4xl lg:max-w-6xl">
-        <div className="pointer-events-none fixed top-40 left-1/2 -z-10 h-72 w-72 -translate-x-1/2 rounded-full bg-accent/20 blur-3xl"> </div>
-        <nav className="flex items-center justify-between px-5 py-6 sticky top-0 z-50 bg-linear-to-b from-bg to-bg/0 backdrop-blur-sm">
-          <a href="#" className="whitespace-nowrap">
+      <div className="mx-auto max-w-4xl lg:max-w-7xl">
+        <div className="pointer-events-none fixed top-40 left-1/2 -z-10 h-72 w-72 -translate-x-1/2 rounded-full bg-accent/20 blur-3xl lg:h-[36rem] lg:w-[36rem] lg:top-20 lg:left-2/3 lg:bg-accent/20 lg:blur-[120px] "> </div>
+        <nav className="flex items-center justify-between px-5 py-6 sticky top-0 z-50 bg-linear-to-b from-bg to-bg/0 backdrop-blur-sm md:px-8 lg:px-8">
+          <a href="#" className="whitespace-nowrap lg:text-lg font-semibold">
             Victor Soto
           </a>
-          <ul className="flex gap-4 text-accent">
+          <ul className="flex gap-4 text-accent  md:gap-6 lg:gap-10">
             <li>
               <a href="#projects">Projects</a>
             </li>
@@ -49,11 +49,11 @@ function App() {
             </li>
           </ul>
         </nav>
-        <section className="px-8 pt-20 pb-10">
+        <section className="mx-5 mt-6 p-4 md:min-h-[600px] lg:p-3 lg:min-h-[700px] justify-center flex flex-col ">
           <p className="mb-4 text-sm uppercase tracking-wide text-accent">Front-end web developer</p>
-          <h1 className="text-3xl md:text-6xl font-bold">I build React interfaces that make sense to real people.</h1>
-          <p className="mt-7 text-slate-400 max-w-xl">A decade of helping clients through the bugs and confusing screens of a web app taught me what frustrates users. I heard their feedback firsthand, so now I build interfaces that avoid those problems, with React, JavaScript, and a psychology background.</p>
-          <div className="mt-6 flex gap-4">
+          <h1 className="text-3xl font-bold md:text-5xl lg:max-w-4xl">I build React interfaces that make sense to real people.</h1>
+          <p className="mt-7 text-slate-400 max-w-xl lg:max-w-2xl lg:text-lg ">A decade of helping clients through the bugs and confusing screens of a web app taught me what frustrates users. I heard their feedback firsthand, so now I build interfaces that avoid those problems, with React, JavaScript, and a psychology background.</p>
+          <div className="mt-12 flex gap-4">
             <a href="#projects" className="bg-accent text-bg font-semibold px-5 py-3 rounded-lg">
               View projects
             </a>
