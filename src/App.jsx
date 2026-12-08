@@ -90,25 +90,19 @@ function App() {
           <p className="text-slate-400 mb-10 lg:max-w-2xl">I'm looking for a front-end role where I can keep building and growing on a team. If you'd like to talk, email me or find me on LinkedIn and GitHub.</p>
 
           <div className="flex gap-6">
-            <div className="flex flex-col items-center gap-3">
-              <FiMail className="text-2xl text-accent" />
-              <a href="mailto:livetoengage@gmail.com" className="text-accent hover:underline">
-                Email me
-              </a>
-            </div>
-            <div className="flex flex-col items-center gap-3">
-              <FaLinkedin className="text-2xl text-accent" />
+            <a className="flex flex-col items-center gap-3 text-accent hover:underline" href="mailto:livetoengage@gmail.com">
+              <FiMail className="text-2xl" />
 
-              <a href="https://www.linkedin.com/in/victor-soto/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
-                LinkedIn
-              </a>
-            </div>
-            <div className="flex flex-col items-center gap-3">
-              <FaGithub className="text-2xl text-accent" />
-              <a href="https://github.com/FixedBits" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
-                GitHub
-              </a>
-            </div>
+              <span>Email me</span>
+            </a>
+            <a className="flex flex-col items-center gap-3 text-accent hover:underline" href="https://www.linkedin.com/in/victor-soto/" target="_blank" rel="noopener noreferrer">
+              <FaLinkedin className="text-2xl" />
+              <span>LinkedIn</span>
+            </a>
+            <a className="flex flex-col items-center gap-3 text-accent hover:underline" href="https://github.com/FixedBits" target="_blank" rel="noopener noreferrer">
+              <FaGithub className="text-2xl" />
+              <span>GitHub</span>
+            </a>
           </div>
         </section>
         <footer className="text-sm px-4 py-6 text-center text-slate-400">&copy; {new Date().getFullYear()} Victor Soto. Built with React and Tailwind.</footer>
