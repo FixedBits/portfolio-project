@@ -33,7 +33,7 @@ function App() {
     <>
       <div className="mx-auto max-w-4xl lg:max-w-7xl">
         <div className="pointer-events-none fixed top-40 left-1/2 -z-10 h-72 w-72 -translate-x-1/2 rounded-full bg-accent/20 blur-3xl lg:h-[36rem] lg:w-[36rem] lg:top-20 lg:left-2/3 lg:bg-accent/20 lg:blur-[120px] "> </div>
-        <nav className="flex items-center justify-between px-5 py-6 sticky top-0 z-50 bg-linear-to-b from-bg to-bg/0 backdrop-blur-sm md:px-8 lg:px-8">
+        <nav className="flex items-center justify-between px-5 py-6 sticky top-0 z-50 bg-linear-to-b from-bg to-bg/0 backdrop-blur-sm md:px-8">
           <a href="#" className="whitespace-nowrap lg:text-lg font-semibold">
             Victor Soto
           </a>
@@ -49,7 +49,7 @@ function App() {
             </li>
           </ul>
         </nav>
-        <section className="mx-5 mt-6 p-4 md:min-h-[600px] lg:p-3 lg:min-h-[700px] justify-center flex flex-col ">
+        <section className="mt-6 px-5 md:px-8 md:min-h-[600px] lg:min-h-[700px] justify-center flex flex-col ">
           <p className="mb-4 text-sm uppercase tracking-wide text-accent">Front-end web developer</p>
           <h1 className="text-3xl font-bold md:text-5xl lg:max-w-4xl">I build React interfaces that make sense to real people.</h1>
           <p className="mt-7 text-slate-400 max-w-xl lg:max-w-2xl lg:text-lg ">A decade of helping clients through the bugs and confusing screens of a web app taught me what frustrates users. I heard their feedback firsthand, so now I build interfaces that avoid those problems, with React, JavaScript, and a psychology background.</p>
@@ -62,7 +62,7 @@ function App() {
             </a>
           </div>
         </section>
-        <section id="projects" className="px-8 pt-10 pb-20 scroll-mt-10">
+        <section id="projects" className="px-5 pt-10 pb-20 scroll-mt-10 md:px-8">
           <h2 className="text-2xl font-bold">Projects</h2>
           <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {projects.map((project) => (
@@ -70,16 +70,16 @@ function App() {
             ))}
           </div>
         </section>
-        <section id="about" className="px-8 py-20 scroll-mt-10">
+        <section id="about" className="px-5 py-10 scroll-mt-10 md:px-8">
           <h2 className=" mb-4 text-2xl font-bold">About</h2>
           <p className="text-slate-400">Psychology taught me that an idea only counts once someone else can test it and get the same result. I bring that mindset to code: I write things that are easy to review, question my own changes, and verify that they work instead of assuming.</p>
           <p className="mt-4 text-slate-400">A decade in client support showed me where interfaces fail people. The most important action looks like plain text, required steps are buried, and users can't tell what they've finished. I build with those lessons in mind.</p>
         </section>
-        <section id="contact" className=" px-8 py-10 scroll-mt-10">
+        <section id="contact" className=" px-5 py-10 scroll-mt-10 md:px-8">
           <h2 className="mb-4 text-2xl font-bold">Contact</h2>
-          <p className="text-slate-400">I'm looking for a front-end role where I can keep building and growing on a team. If you'd like to talk, email me or find me on LinkedIn and GitHub.</p>
+          <p className="text-slate-400 mb-10">I'm looking for a front-end role where I can keep building and growing on a team. If you'd like to talk, email me or find me on LinkedIn and GitHub.</p>
 
-          <div className="flex justify-center mt-6 gap-8">
+          <div className="flex justify-center gap-6">
             <div className="flex flex-col items-center gap-3">
               <FiMail className="text-2xl text-accent" />
               <a href="mailto:livetoengage@gmail.com" className="text-accent hover:underline">
