@@ -7,6 +7,7 @@ import todoAppPage from "../images/todo-app.png";
 const projects = [
   {
     id: 1,
+    featured: true,
     image: crmDashboardPage,
     title: "CRM Client Dashboard",
     description: "Multi-page client dashboard with charts, activity feed, client records, and reports, including add, edit, and delete.",
@@ -16,6 +17,7 @@ const projects = [
   },
   {
     id: 2,
+    featured: true,
     image: financialTrackerPage,
     title: "Financial Tracker",
     description: "Track income and expenses with filters, editing, and saved data that stays after a refresh.",
@@ -25,6 +27,7 @@ const projects = [
   },
   {
     id: 3,
+    featured: true,
     image: reactQaKnowledgeBasePage,
     title: "React Q&A Knowledge Base",
     description: "Searchable question and answer cards covering React concepts, with live filtering.",
@@ -34,6 +37,7 @@ const projects = [
   },
   {
     id: 4,
+    featured: false,
     image: uiShowcasePage,
     title: "UI Showcase",
     description: "Component showcase in plain HTML, CSS, and JavaScript, with an accessible modal and scroll-in animations.",
@@ -43,6 +47,7 @@ const projects = [
   },
   {
     id: 5,
+    featured: false,
     image: todoAppPage,
     title: "Todo App",
     description: "A fundamentals project built with plain HTML, CSS, and JavaScript, saving tasks in local storage.",

@@ -65,21 +65,31 @@ function App() {
         <section id="projects" className="px-5 pt-10 pb-20 scroll-mt-10 md:px-8">
           <h2 className="text-2xl font-bold">Projects</h2>
           <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {projects.map((project) => (
-              <ProjectCard key={project.id} project={project} />
-            ))}
+            {projects
+              .filter((project) => project.featured)
+              .map((project) => (
+                <ProjectCard key={project.id} project={project} />
+              ))}
+          </div>
+          <h3 className="mt-12 mb-4 text-xl font-bold">Also built</h3>
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+            {projects
+              .filter((project) => !project.featured)
+              .map((project) => (
+                <ProjectCard key={project.id} project={project} />
+              ))}
           </div>
         </section>
         <section id="about" className="px-5 py-10 scroll-mt-10 md:px-8">
           <h2 className=" mb-4 text-2xl font-bold">About</h2>
-          <p className="text-slate-400">Psychology taught me that an idea only counts once someone else can test it and get the same result. I bring that mindset to code: I write things that are easy to review, question my own changes, and verify that they work instead of assuming.</p>
-          <p className="mt-4 text-slate-400">A decade in client support showed me where interfaces fail people. The most important action looks like plain text, required steps are buried, and users can't tell what they've finished. I build with those lessons in mind.</p>
+          <p className="text-slate-400 lg:max-w-2xl">Psychology taught me that an idea only counts once someone else can test it and get the same result. I bring that mindset to code: I write things that are easy to review, question my own changes, and verify that they work instead of assuming.</p>
+          <p className="mt-4 text-slate-400 lg:max-w-2xl">A decade in client support showed me where interfaces fail people. The most important action looks like plain text, required steps are buried, and users can't tell what they've finished. I build with those lessons in mind.</p>
         </section>
         <section id="contact" className=" px-5 py-10 scroll-mt-10 md:px-8">
           <h2 className="mb-4 text-2xl font-bold">Contact</h2>
-          <p className="text-slate-400 mb-10">I'm looking for a front-end role where I can keep building and growing on a team. If you'd like to talk, email me or find me on LinkedIn and GitHub.</p>
+          <p className="text-slate-400 mb-10 lg:max-w-2xl">I'm looking for a front-end role where I can keep building and growing on a team. If you'd like to talk, email me or find me on LinkedIn and GitHub.</p>
 
-          <div className="flex justify-center gap-6">
+          <div className="flex gap-6">
             <div className="flex flex-col items-center gap-3">
               <FiMail className="text-2xl text-accent" />
               <a href="mailto:livetoengage@gmail.com" className="text-accent hover:underline">
