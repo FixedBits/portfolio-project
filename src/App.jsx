@@ -7,7 +7,7 @@ function ProjectCard({ project }) {
   return (
     <div className="flex flex-col gap-6  rounded-lg border border-white/10 bg-white/5 p-6 shadow-lg backdrop-blur-md">
       <a href={project.liveDemo} target="_blank" rel="noopener noreferrer">
-        <img src={project.image} alt={project.title} className={`rounded-lg w-full aspect-video ${project.featured ? "object-cover object-top" : "object-contain "}`} />
+        <img src={project.image} alt={project.title} className={`rounded-lg w-full aspect-video ${project.featured ? "object-cover object-top" : "object-contain"}`} />
       </a>
 
       <h3 className="text-xl font-bold">{project.title}</h3>
