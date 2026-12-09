@@ -5,10 +5,13 @@ import projects from "./data/projects";
 
 function ProjectCard({ project }) {
   return (
-    <div className="flex flex-col gap-6 rounded-lg border border-white/10 bg-white/5 p-6 shadow-lg backdrop-blur-md">
-      <img src={project.image} alt={project.title} className="rounded-lg w-full aspect-video object-cover object-top" />
+    <div className="flex flex-col gap-6  rounded-lg border border-white/10 bg-white/5 p-6 shadow-lg backdrop-blur-md">
+      <a href={project.liveDemo} target="_blank" rel="noopener noreferrer">
+        <img src={project.image} alt={project.title} className={`rounded-lg w-full aspect-video ${project.featured ? "object-cover object-top" : "object-contain "}`} />
+      </a>
+
       <h3 className="text-xl font-bold">{project.title}</h3>
-      <p>{project.description}</p>
+      <p className="flex-grow">{project.description}</p>
       <ul className="flex flex-wrap gap-2">
         {project.tags.map((tag) => (
           <li key={tag} className="rounded-full bg-accent/20 px-3 py-1 text-xs text-accent">
@@ -82,7 +85,7 @@ function App() {
         </section>
         <section id="about" className="px-5 py-10 scroll-mt-10 md:px-8">
           <h2 className=" mb-4 text-2xl font-bold">About</h2>
-          <p className="text-slate-400 lg:max-w-2xl">Psychology taught me that an idea only counts once someone else can test it and get the same result. I bring that mindset to code: I write things that are easy to review, question my own changes, and verify that they work instead of assuming.</p>
+          <p className="text-slate-400 lg:max-w-2xl">Psychology taught me that a result is only trustworthy once someone else can test it and get the same outcome. I bring that mindset to code: I write clear, readable code that a teammate can review without guessing, question my own changes, and verify that they work instead of assuming. I keep taking on harder problems as I learn.</p>
           <p className="mt-4 text-slate-400 lg:max-w-2xl">A decade in client support showed me where interfaces fail people. The most important action looks like plain text, required steps are buried, and users can't tell what they've finished. I build with those lessons in mind.</p>
         </section>
         <section id="contact" className=" px-5 py-10 scroll-mt-10 md:px-8">
