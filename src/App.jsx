@@ -5,7 +5,7 @@ import projects from "./data/projects";
 
 function ProjectCard({ project }) {
   return (
-    <div className="flex flex-col gap-6  rounded-lg border border-white/10 bg-white/5 p-6 shadow-lg backdrop-blur-md">
+    <div className="flex flex-col gap-6  rounded-lg border border-white/10 bg-white/5 p-6 shadow-lg backdrop-blur-md transition-all duration-300  hover:shadow-xl hover:border-white/20">
       <a href={project.liveDemo} target="_blank" rel="noopener noreferrer">
         <img src={project.image} alt={project.title} className={`rounded-lg w-full aspect-video ${project.featured ? "object-cover object-top" : "object-contain"}`} loading="lazy" />
       </a>
@@ -20,10 +20,10 @@ function ProjectCard({ project }) {
         ))}
       </ul>
       <div className="flex gap-4">
-        <a href={project.liveDemo} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
+        <a href={project.liveDemo} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline transition hover:text-accent/80">
           Live Demo
         </a>
-        <a href={project.sourceCode} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
+        <a href={project.sourceCode} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline transition hover:text-accent/80">
           Source Code
         </a>
       </div>
@@ -42,13 +42,19 @@ function App() {
           </a>
           <ul className="flex gap-4 text-accent  md:gap-6 lg:gap-10">
             <li>
-              <a href="#projects">Projects</a>
+              <a href="#projects" className="transition hover:text-accent/80">
+                Projects
+              </a>
             </li>
             <li>
-              <a href="#about">About</a>
+              <a href="#about" className="transition hover:text-accent/80">
+                About
+              </a>
             </li>
             <li>
-              <a href="#contact">Contact</a>
+              <a href="#contact" className="transition hover:text-accent/80">
+                Contact
+              </a>
             </li>
           </ul>
         </nav>
@@ -57,10 +63,10 @@ function App() {
           <h1 className="text-3xl font-bold md:text-5xl lg:max-w-4xl">I build React interfaces that make sense to real people.</h1>
           <p className="mt-7 text-slate-400 max-w-xl lg:max-w-2xl lg:text-lg ">A decade of helping clients through the bugs and confusing screens of a web app taught me what frustrates users. I heard their feedback firsthand, so now I build interfaces that avoid those problems, with React, JavaScript, and a psychology background.</p>
           <div className="mt-12 flex gap-4">
-            <a href="#projects" className="bg-accent text-bg font-semibold px-5 py-3 rounded-lg">
+            <a href="#projects" className="bg-accent text-bg font-bold px-5 py-3 rounded-lg transition hover:opacity-90">
               View projects
             </a>
-            <a href="https://github.com/FixedBits" target="_blank" rel="noopener noreferrer" className="border border-accent text-accent font-semibold px-5 py-3 rounded-lg">
+            <a href="https://github.com/FixedBits" target="_blank" rel="noopener noreferrer" className="border border-accent text-accent font-bold px-5 py-3 rounded-lg transition hover:bg-accent/10">
               GitHub
             </a>
           </div>
@@ -93,16 +99,16 @@ function App() {
           <p className="text-slate-400 mb-10 lg:max-w-2xl">I'm looking for a front-end role where I can keep building and growing on a team. If you'd like to talk, email me or find me on LinkedIn and GitHub.</p>
 
           <div className="flex gap-6">
-            <a className="flex flex-col items-center gap-3 text-accent hover:underline" href="mailto:livetoengage@gmail.com">
+            <a className="flex flex-col items-center gap-3 text-accent hover:underline transition hover:text-accent/80" href="mailto:livetoengage@gmail.com">
               <FiMail className="text-2xl" />
 
               <span>Email me</span>
             </a>
-            <a className="flex flex-col items-center gap-3 text-accent hover:underline" href="https://www.linkedin.com/in/victor-soto/" target="_blank" rel="noopener noreferrer">
+            <a className="flex flex-col items-center gap-3 text-accent hover:underline transition hover:text-accent/80" href="https://www.linkedin.com/in/victor-soto/" target="_blank" rel="noopener noreferrer">
               <FaLinkedin className="text-2xl" />
               <span>LinkedIn</span>
             </a>
-            <a className="flex flex-col items-center gap-3 text-accent hover:underline" href="https://github.com/FixedBits" target="_blank" rel="noopener noreferrer">
+            <a className="flex flex-col items-center gap-3 text-accent hover:underline transition hover:text-accent/80 " href="https://github.com/FixedBits" target="_blank" rel="noopener noreferrer">
               <FaGithub className="text-2xl" />
               <span>GitHub</span>
             </a>
