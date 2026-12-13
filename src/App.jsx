@@ -8,7 +8,9 @@ function ProjectCard({ project }) {
   return (
     <div className="flex flex-col gap-6  rounded-lg border border-white/10 bg-white/5 p-6 shadow-lg backdrop-blur-md transition-all duration-300  hover:shadow-xl hover:border-white/20">
       <a href={project.liveDemo} target="_blank" rel="noopener noreferrer">
-        <img src={project.image} alt={project.title} className={`rounded-lg w-full aspect-video ${project.featured ? "object-cover object-top" : "object-contain"}`} loading="lazy" />
+        <div className="rounded-lg overflow-hidden bg-white/5 ">
+          <img src={project.image} alt={project.title} className={`w-full h-full ${project.featured ? "object-cover object-top" : "object-contain"}`} loading="lazy" />
+        </div>
       </a>
 
       <h3 className="text-xl font-bold">{project.title}</h3>
@@ -63,10 +65,10 @@ function App() {
         </nav>
 
         {/* Hero */}
-        <section className="mt-6 px-5 md:px-8 md:min-h-[600px] lg:min-h-[700px] justify-center flex flex-col ">
+        <section className="mt-6 px-5 md:px-8 md:min-h-[600px] lg:min-h-[700px] justify-center flex flex-col">
           <p className="mb-4 text-sm uppercase tracking-wide text-accent">Front-end web developer</p>
           <h1 className="text-3xl font-bold md:text-5xl lg:max-w-4xl">I build React interfaces that make sense to real people.</h1>
-          <p className="mt-7 text-slate-400 max-w-xl lg:max-w-2xl lg:text-lg ">A decade of helping clients through the bugs and confusing screens of a web app taught me what frustrates users. I heard their feedback firsthand, so now I build interfaces that avoid those problems, with React, JavaScript, and a psychology background.</p>
+          <p className="mt-7 text-slate-400 max-w-xl lg:max-w-2xl lg:text-lg">A decade of supporting clients taught me what frustrates users. I heard their feedback firsthand, so now I build clear, easy-to-use interfaces with React and JavaScript.</p>
           <div className="mt-12 flex gap-4">
             <a href="#projects" className="bg-accent text-bg font-bold px-5 py-3 rounded-lg transition hover:opacity-90">
               View projects
@@ -100,8 +102,7 @@ function App() {
         {/* About */}
         <section id="about" className="px-5 py-10 scroll-mt-10 md:px-8">
           <h2 className=" mb-4 text-2xl font-bold">About</h2>
-          <p className="text-slate-400 lg:max-w-2xl">Psychology taught me that a result is only trustworthy once someone else can test it and get the same outcome. I bring that mindset to code: I write clear, readable code that a teammate can review without guessing, question my own changes, and verify that they work instead of assuming. I keep taking on harder problems as I learn.</p>
-          <p className="mt-4 text-slate-400 lg:max-w-2xl">A decade in client support showed me where interfaces fail people. The most important action looks like plain text, required steps are buried, and users can't tell what they've finished. I build with those lessons in mind.</p>
+          <p className="text-slate-400 lg:max-w-2xl">For a decade I supported clients using web apps and answered their questions in real time. That work built strong customer service skills, and it showed me where users get stuck, like unclear buttons, hidden steps, and not knowing what's been finished. I passed that feedback along, and now I build React interfaces that make those moments easier for users.</p>
         </section>
 
         {/* Contact */}
