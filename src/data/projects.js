@@ -1,9 +1,11 @@
+// Image imports for each project
 import crmDashboardPage from "../images/crm-dashboard-page.png";
 import financialTrackerPage from "../images/financial-tracker.png";
 import reactQaKnowledgeBasePage from "../images/react-qa-app.png";
 import uiShowcasePage from "../images/ui-showcase-content.png";
 import todoAppPage from "../images/todo-app.png";
 
+// Each project has a "featured" flag used to split them into the Projects and "Also built" sections
 const projects = [
   {
     id: 1,
