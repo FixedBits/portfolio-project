@@ -3,6 +3,7 @@ import { FiMail } from "react-icons/fi";
 import { FaLinkedin, FaGithub } from "react-icons/fa";
 import projects from "./data/projects";
 
+// Reusable card for one project, used in both the featured and "Also built" grids
 function ProjectCard({ project }) {
   return (
     <div className="flex flex-col gap-6  rounded-lg border border-white/10 bg-white/5 p-6 shadow-lg backdrop-blur-md transition-all duration-300  hover:shadow-xl hover:border-white/20">
@@ -36,6 +37,8 @@ function App() {
     <>
       <div className="mx-auto max-w-4xl lg:max-w-7xl">
         <div className="pointer-events-none fixed top-40 left-1/2 -z-10 h-72 w-72 -translate-x-1/2 rounded-full bg-accent/20 blur-3xl lg:h-[36rem] lg:w-[36rem] lg:top-20 lg:left-2/3 lg:bg-accent/20 lg:blur-[120px] "> </div>
+
+        {/* Nav */}
         <nav className="flex items-center justify-between px-5 py-6 sticky top-0 z-50 bg-linear-to-b from-bg to-bg/0 backdrop-blur-sm md:px-8">
           <a href="#" className="whitespace-nowrap lg:text-lg font-semibold">
             Victor Soto
@@ -58,6 +61,8 @@ function App() {
             </li>
           </ul>
         </nav>
+
+        {/* Hero */}
         <section className="mt-6 px-5 md:px-8 md:min-h-[600px] lg:min-h-[700px] justify-center flex flex-col ">
           <p className="mb-4 text-sm uppercase tracking-wide text-accent">Front-end web developer</p>
           <h1 className="text-3xl font-bold md:text-5xl lg:max-w-4xl">I build React interfaces that make sense to real people.</h1>
@@ -71,6 +76,8 @@ function App() {
             </a>
           </div>
         </section>
+
+        {/* Projects */}
         <section id="projects" className="px-5 pt-10 pb-20 scroll-mt-10 md:px-8">
           <h2 className="text-2xl font-bold">Projects</h2>
           <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -89,11 +96,15 @@ function App() {
               ))}
           </div>
         </section>
+
+        {/* About */}
         <section id="about" className="px-5 py-10 scroll-mt-10 md:px-8">
           <h2 className=" mb-4 text-2xl font-bold">About</h2>
           <p className="text-slate-400 lg:max-w-2xl">Psychology taught me that a result is only trustworthy once someone else can test it and get the same outcome. I bring that mindset to code: I write clear, readable code that a teammate can review without guessing, question my own changes, and verify that they work instead of assuming. I keep taking on harder problems as I learn.</p>
           <p className="mt-4 text-slate-400 lg:max-w-2xl">A decade in client support showed me where interfaces fail people. The most important action looks like plain text, required steps are buried, and users can't tell what they've finished. I build with those lessons in mind.</p>
         </section>
+
+        {/* Contact */}
         <section id="contact" className=" px-5 py-10 scroll-mt-10 md:px-8">
           <h2 className="mb-4 text-2xl font-bold">Contact</h2>
           <p className="text-slate-400 mb-10 lg:max-w-2xl">I'm looking for a front-end role where I can keep building and growing on a team. If you'd like to talk, email me or find me on LinkedIn and GitHub.</p>
@@ -114,6 +125,8 @@ function App() {
             </a>
           </div>
         </section>
+
+        {/* Footer */}
         <footer className="text-sm px-4 py-6 text-center text-slate-400">&copy; {new Date().getFullYear()} Victor Soto. Built with React and Tailwind.</footer>
       </div>
     </>
