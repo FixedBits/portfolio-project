@@ -1,13 +1,17 @@
 @import "tailwindcss";
 
+/* Custom color tokens used throughout the site (bg + accent) */
 @theme {
   --color-bg: #0a1220;
   --color-accent: #6ea8ff;
 }
 
+/* Smooth scrolling for the nav's anchor links */
 html {
   scroll-behavior: smooth;
 }
+
+/* Base page background and text color */
 body {
   background-color: var(--color-bg);
   color: #e6edf7;
