@@ -8,8 +8,8 @@ function ProjectCard({ project }) {
   return (
     <div className="flex flex-col gap-6  rounded-lg border border-white/10 bg-white/5 p-6 shadow-lg backdrop-blur-md transition-all duration-300  hover:shadow-xl hover:border-white/20">
       <a href={project.liveDemo} target="_blank" rel="noopener noreferrer">
-        <div className="rounded-lg overflow-hidden bg-white/5 ">
-          <img src={project.image} alt={project.title} className={`w-full h-full ${project.featured ? "object-cover object-top" : "object-contain"}`} loading="lazy" />
+        <div className="rounded-lg overflow-hidden bg-white/1 aspect-video border border-transparent transition-all duration-300 hover:scale-103 hover:shadow-lg hover:border-white/10">
+          <img src={project.image} alt={project.title} className={`w-full h-full ${project.featured ? "object-cover object-top" : ""}`} loading="lazy" />
         </div>
       </a>
 
@@ -90,7 +90,7 @@ function App() {
               ))}
           </div>
           <h3 className="mt-12 mb-4 text-xl font-bold">Also built</h3>
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
             {projects
               .filter((project) => !project.featured)
               .map((project) => (
@@ -109,11 +109,9 @@ function App() {
         <section id="contact" className=" px-5 py-10 scroll-mt-10 md:px-8">
           <h2 className="mb-4 text-2xl font-bold">Contact</h2>
           <p className="text-slate-400 mb-10 lg:max-w-2xl">I'm looking for a front-end role where I can keep building and growing on a team. If you'd like to talk, email me or find me on LinkedIn and GitHub.</p>
-
           <div className="flex gap-6">
             <a className="flex flex-col items-center gap-3 text-accent hover:underline transition hover:text-accent/80" href="mailto:livetoengage@gmail.com">
               <FiMail className="text-2xl" />
-
               <span>Email me</span>
             </a>
             <a className="flex flex-col items-center gap-3 text-accent hover:underline transition hover:text-accent/80" href="https://www.linkedin.com/in/victor-soto/" target="_blank" rel="noopener noreferrer">

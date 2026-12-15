@@ -4,6 +4,7 @@ import financialTrackerPage from "../images/financial-tracker.png";
 import reactQaKnowledgeBasePage from "../images/react-qa-app.png";
 import uiShowcasePage from "../images/ui-showcase-content.png";
 import todoAppPage from "../images/todo-app.png";
+import portfolioProjectPage from "../images/portfolio-hero.png";
 
 // Each project has a "featured" flag used to split them into the Projects and "Also built" sections
 const projects = [
@@ -13,7 +14,7 @@ const projects = [
     image: crmDashboardPage,
     title: "CRM Client Dashboard",
     description: "Multi-page client dashboard with charts, activity feed, client records, and reports, including add, edit, and delete.",
-    tags: ["React", "React Router", "Recharts"],
+    tags: ["React", "React Router", "Vite", "Recharts", "localStorage"],
     liveDemo: "https://fixedbits.github.io/client-dashboard/",
     sourceCode: "https://github.com/FixedBits/client-dashboard",
   },
@@ -40,6 +41,16 @@ const projects = [
   {
     id: 4,
     featured: false,
+    image: portfolioProjectPage,
+    title: "Portfolio Project",
+    description: "My personal portfolio site, built to show my web projects in one place. Responsive layout from phone to desktop, with React and Tailwind CSS.",
+    tags: ["React", "Tailwind CSS", "Vite"],
+    liveDemo: "https://fixedbits.github.io/portfolio-project/",
+    sourceCode: "https://github.com/FixedBits/portfolio-project",
+  },
+  {
+    id: 5,
+    featured: false,
     image: uiShowcasePage,
     title: "UI Showcase",
     description: "Component showcase in plain HTML, CSS, and JavaScript, with an accessible modal and scroll-in animations.",
@@ -48,7 +59,7 @@ const projects = [
     sourceCode: "https://github.com/FixedBits/ui-showcase",
   },
   {
-    id: 5,
+    id: 6,
     featured: false,
     image: todoAppPage,
     title: "Todo App",
@@ -58,5 +69,4 @@ const projects = [
     sourceCode: "https://github.com/FixedBits/local-to-do-list",
   },
 ];
-
 export default projects;
