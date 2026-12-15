@@ -8,7 +8,7 @@ function ProjectCard({ project }) {
   return (
     <div className="flex flex-col gap-6  rounded-lg border border-white/10 bg-white/5 p-6 shadow-lg backdrop-blur-md transition-all duration-300  hover:shadow-xl hover:border-white/20">
       <a href={project.liveDemo} target="_blank" rel="noopener noreferrer">
-        <div className="rounded-lg overflow-hidden bg-white/1 aspect-video border border-transparent transition-all duration-300 hover:scale-103 hover:shadow-lg hover:border-white/10">
+        <div className="rounded-lg overflow-hidden bg-white/1 aspect-video border border-white/5 transition-all duration-300 hover:scale-103 hover:shadow-lg hover:border-white/10">
           <img src={project.image} alt={project.title} className={`w-full h-full ${project.featured ? "object-cover object-top" : ""}`} loading="lazy" />
         </div>
       </a>
