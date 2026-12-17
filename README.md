@@ -27,4 +27,4 @@ My personal portfolio site, built to show my web projects in one place. Mobile-f
 
 ## Author
 
-Built by [FixedBits](https://github.com/FixedBits).
+Built by [FixedBits](https://github.com/FixedBits)
