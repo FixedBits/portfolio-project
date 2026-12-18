@@ -6,7 +6,7 @@ import uiShowcasePage from "../images/ui-showcase-content.png";
 import todoAppPage from "../images/todo-app.png";
 import portfolioProjectPage from "../images/portfolio-hero.png";
 
-// Each project has a "featured" flag used to split them into the Projects and "Also built" sections
+// Each project has a "featured" flag used to split them into the "Projects"and "Also built" sections
 const projects = [
   {
     id: 1,
