@@ -109,7 +109,7 @@ function App() {
           <h2 className="mb-4 text-2xl font-bold">Contact</h2>
           <p className="text-slate-400 mb-10 lg:max-w-2xl">I'm looking for a front-end role where I can keep building and growing on a team. If you'd like to talk, email me or find me on LinkedIn and GitHub.</p>
           <div className="flex gap-6">
-            <a className="flex flex-col items-center gap-3 text-accent hover:underline transition hover:text-accent/80" href="mailto:livetoengage@gmail.com">
+            <a className="flex flex-col items-center gap-3 text-accent hover:underline transition hover:text-accent/80" href="mailto:connectwithsoto@outlook.com">
               <FiMail className="text-2xl" />
               <span>Email me</span>
             </a>
