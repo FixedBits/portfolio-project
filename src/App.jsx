@@ -22,10 +22,10 @@ function ProjectCard({ project }) {
         ))}
       </ul>
       <div className="flex gap-4">
-        <a href={project.liveDemo} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline transition hover:text-accent/80">
+        <a href={project.liveDemo} target="_blank" rel="noopener noreferrer" aria-label={`View live demo of ${project.title}`} className="text-accent hover:underline transition hover:text-accent/80">
           Live Demo
         </a>
-        <a href={project.sourceCode} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline transition hover:text-accent/80">
+        <a href={project.sourceCode} target="_blank" rel="noopener noreferrer" aria-label={`View source code of ${project.title}`} className="text-accent hover:underline transition hover:text-accent/80">
           Source Code
         </a>
       </div>
