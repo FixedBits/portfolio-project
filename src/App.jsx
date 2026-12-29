@@ -102,6 +102,10 @@ function App() {
           <section id="about" className="px-5 py-10 scroll-mt-10 md:px-8">
             <h2 className=" mb-4 text-2xl font-bold">About</h2>
             <p className="text-slate-400 lg:max-w-2xl">For a decade I supported clients using web apps and answered their questions in real time. That work built strong customer service skills, and it showed me where users get stuck, like unclear buttons, hidden steps, and not knowing what's been finished. I passed that feedback along, and now I build React interfaces that make those moments easier for users.</p>
+
+            <h3 className="mt-6 mb-4 text-xl font-bold">Education</h3>
+            <p className="text-slate-400 lg:max-w-2xl">Bachelor of Science in Web Development, Bellevue University, 2024.</p>
+            <p className="text-slate-400 lg:max-w-2xl">Bachelor of Science in Psychology, University of Utah, 2017.</p>
           </section>
 
           {/* Contact */}
