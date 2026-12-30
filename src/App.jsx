@@ -67,7 +67,7 @@ function App() {
           <section className="mt-6 px-5 md:px-8 md:min-h-[600px] lg:min-h-[700px] justify-center flex flex-col">
             <p className="mb-4 text-sm uppercase tracking-wide text-accent">Front-end web developer</p>
             <h1 className="text-3xl font-bold md:text-5xl lg:max-w-4xl">I build React interfaces that make sense to real people.</h1>
-            <p className="mt-7 text-slate-400 max-w-xl lg:max-w-2xl lg:text-lg">A decade of supporting clients taught me what frustrates users. I heard their feedback firsthand, so now I build clear, easy-to-use interfaces with React, Vite, and JavaScript. You can see my projects below, and next I'm learning SQL and PostgreSQL.</p>
+            <p className="mt-7 text-slate-400 max-w-xl lg:max-w-2xl lg:text-lg">A decade of supporting clients taught me what frustrates users. I heard their feedback firsthand, so now I build clear, easy-to-use interfaces with React, Vite, and JavaScript. You can see my projects below. SQL and PostgreSQL are next on my list.</p>
             <div className="mt-12 flex gap-4">
               <a href="#projects" className="bg-accent text-bg font-bold px-5 py-3 rounded-lg transition hover:opacity-90">
                 View projects
