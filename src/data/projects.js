@@ -23,7 +23,7 @@ const projects = [
     featured: true,
     image: financialTrackerPage,
     title: "Financial Tracker",
-    description: "Track income and expenses with filters, editing, and saved data that stays after a refresh.",
+    description: "Track income and expenses with filters, editing, and saved data that stays after a refresh. You can choose the Expense or Income button, then enter the amount with the keyboard or your phone's keypad.",
     tags: ["React", "localStorage"],
     liveDemo: "https://fixedbits.github.io/financial-tracker/",
     sourceCode: "https://github.com/FixedBits/financial-tracker",
