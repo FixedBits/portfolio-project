@@ -13,7 +13,7 @@ const projects = [
     featured: true,
     image: crmDashboardPage,
     title: "CRM Client Dashboard",
-    description: "Multi-page client dashboard with charts, activity feed, client records, and reports, including add, edit, and delete.",
+    description: "Multi-page React client dashboard with charts, activity feed, and reports. Manage client records with add, edit, delete, search, and status filtering.",
     tags: ["React", "React Router", "Vite", "Recharts", "localStorage"],
     liveDemo: "https://fixedbits.github.io/client-dashboard/",
     sourceCode: "https://github.com/FixedBits/client-dashboard",
